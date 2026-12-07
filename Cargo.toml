@@ -1,0 +1,11 @@
+[package]
+name = "rust_selock"
+version = "0.1.0"
+edition = "2021"
+description = "Per-processor Shared-Exclusive (SE) lock model and verification suite for multicore seL4"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(loom)'] }
+
+[target.'cfg(loom)'.dependencies]
+loom = "0.7"
