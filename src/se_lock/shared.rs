@@ -2,7 +2,6 @@
 //!
 //! Faithfully models the initial protocol where readers advertise presence via
 //! `R[core] = true` without checking `W` or `U`, allowing Loom to prove the
-//! resulting mutual-exclusion violation in Phase 11.
 
 use crate::{
     se_lock::InitialSeLock,

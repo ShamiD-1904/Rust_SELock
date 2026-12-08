@@ -6,6 +6,7 @@
 
 pub mod queue;
 pub mod shared;
+pub mod upgrade;
 
 use crate::{
     se_lock::queue::ClhQueueLock,
