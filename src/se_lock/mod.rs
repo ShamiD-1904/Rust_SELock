@@ -5,6 +5,7 @@
 //! and FIFO CLH writer queue) prior to formal counterexample extraction and refactoring.
 
 pub mod queue;
+pub mod shared;
 
 use crate::{
     se_lock::queue::ClhQueueLock,
