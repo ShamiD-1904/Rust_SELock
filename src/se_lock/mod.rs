@@ -7,6 +7,7 @@
 pub mod queue;
 pub mod shared;
 pub mod upgrade;
+pub mod exclusive;
 
 use crate::{
     se_lock::queue::ClhQueueLock,
