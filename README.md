@@ -12,7 +12,6 @@
 - `tests/miri_checks.rs` : Miri Undefined Behavior (UB), Stacked Borrows, and 40-core alignment audit.
 - `tests/loom_concurrency.rs` : Loom weak-memory counterexample proofs for broken reader-writer exclusion and stale upgrade state.
 - `examples/scaling_sim.rs` : 1-to-64 core L1D footprint, $O(1)$ read / $O(N)$ writer scan latency, and contention benchmark.
-- `docs/initial_design_flaws.md` : Full analysis of Loom traces, scaling metrics, and architectural fixes for the successor repository.
 
 ## Verification & Benchmark Commands
 
